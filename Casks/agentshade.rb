@@ -1,6 +1,6 @@
 cask "agentshade" do
-  version "1.6.0"
-  sha256 "4934697100c680b7ce7d77754ec9e81a5c3afab1004bb4571c9010a8db819580"
+  version "1.6.1"
+  sha256 "09eafe6b422a70e1f471397725b814dcbc24ca766ea362bfa6c490f19a06e270"
 
   url "https://github.com/CoachSteff/agentshade/releases/download/v#{version}/Agentshade-#{version}.dmg"
   name "Agentshade"
