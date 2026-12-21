@@ -16,8 +16,9 @@ Update with `brew upgrade --cask agentshade`; remove with `brew uninstall --cask
 | Cask | App | Requires |
 |---|---|---|
 | `agentshade` | [Agentshade](https://github.com/CoachSteff/agentshade), a screen shade that shows which AI agents are working | macOS 15 Sequoia or later, Apple silicon |
+| `dayshade` | [Dayshade](https://github.com/CoachSteff/dayshade), a menu bar app that tints the desktop | macOS 15 Sequoia or later, Apple silicon |
 
-More casks will be listed here as they are added.
+`Casks/dayshade.rb` is updated by `./build.sh release` in the Dayshade repository, and `Casks/agentshade.rb` by `tools/update-cask.sh` in the Agentshade repository; do not edit their version and checksum by hand.
 
 ## Licence
 
