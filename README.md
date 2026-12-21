@@ -1,16 +1,24 @@
-# homebrew-tap
+# CoachSteff Homebrew tap
 
-Homebrew tap of [CoachSteff](https://github.com/CoachSteff).
+Casks for apps by [CoachSteff](https://github.com/CoachSteff). Add the tap once, then install by name:
 
-```bash
+```sh
 brew tap coachsteff/tap
-brew install --cask coachsteff/tap/dayshade
+brew install --cask coachsteff/tap/agentshade
 ```
 
-Upgrade with `brew upgrade --cask dayshade`; remove with `brew uninstall --cask dayshade` (add `--zap` to delete its settings too).
+Or in one step, without tapping first: `brew install --cask coachsteff/tap/agentshade`.
 
-| Cask | What it is |
-|---|---|
-| `dayshade` | [Dayshade](https://github.com/CoachSteff/dayshade), a menu bar app that tints the desktop. macOS 15 or later, Apple silicon. |
+Update with `brew upgrade --cask agentshade`; remove with `brew uninstall --cask agentshade` (add `--zap` to delete its preferences too).
 
-`Casks/dayshade.rb` is updated by `./build.sh release` in the Dayshade repository; do not edit its version and checksum by hand.
+## Casks
+
+| Cask | App | Requires |
+|---|---|---|
+| `agentshade` | [Agentshade](https://github.com/CoachSteff/agentshade), a screen shade that shows which AI agents are working | macOS 15 Sequoia or later, Apple silicon |
+
+More casks will be listed here as they are added.
+
+## Licence
+
+BSD 2-Clause (see [LICENSE](LICENSE)). It covers only the cask files in this tap; the apps they install keep their own licences.
