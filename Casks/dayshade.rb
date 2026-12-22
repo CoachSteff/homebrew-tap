@@ -17,6 +17,8 @@ cask "dayshade" do
 
   app "Dayshade.app"
 
+  uninstall quit: "io.github.coachsteff.dayshade"
+
   zap trash: [
     "~/Library/Application Support/Dayshade",
     "~/Library/Preferences/io.github.coachsteff.dayshade.plist",
