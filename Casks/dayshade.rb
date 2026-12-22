@@ -4,7 +4,7 @@ cask "dayshade" do
 
   url "https://github.com/CoachSteff/dayshade/releases/download/v#{version}/Dayshade-#{version}.dmg"
   name "Dayshade"
-  desc "Menu bar app that tints the desktop with the colours of the day"
+  desc "Calm, branded desktop for every screen you share"
   homepage "https://github.com/CoachSteff/dayshade"
 
   livecheck do
