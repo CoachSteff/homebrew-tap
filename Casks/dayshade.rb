@@ -1,6 +1,6 @@
 cask "dayshade" do
-  version "1.10.1"
-  sha256 "9fe9c202bcd44cc28af928f8120fc9dccd43c2cd5afce6fc5a2fa31f59df2fc0"
+  version "1.11.0"
+  sha256 "beda2a85c7c5bbdf87a1f648f9f87104c9bedb9c357d14574862d25fb84461c5"
 
   url "https://github.com/CoachSteff/dayshade/releases/download/v#{version}/Dayshade-#{version}.dmg"
   name "Dayshade"
